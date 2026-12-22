@@ -76,3 +76,5 @@ arm_64bit=0
 # override inherited settings back to restore 64-bit kernel on Pi Zero 2 W
 [pi02]
 arm_64bit=1
+dtparam=i2c_arm=on
+dtoverlay=i2c-rtc,ds3231
